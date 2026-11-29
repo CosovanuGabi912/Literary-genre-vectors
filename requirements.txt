@@ -1,0 +1,11 @@
+laion_clap
+librosa
+huggingface_hub
+requests
+numpy
+pandas
+scipy
+scikit-learn
+matplotlib
+seaborn
+pytest
