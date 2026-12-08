@@ -23,6 +23,7 @@ Notebook-ul este gândit pentru Google Colab (cu GPU):
 Testele pot fi rulate și local:
 
 ```bash
+pip install --no-deps laion_clap
 pip install -r requirements.txt
 python -m pytest -q tests
 ```

@@ -1,4 +1,16 @@
-laion_clap
+# laion_clap se instalează separat, cu `pip install --no-deps laion_clap`:
+# pachetul cere numpy<2, dar codul folosit aici merge și cu numpy 2 (cel din Colab).
+# Mai jos sunt dependențele de care are nevoie, fără restricția pe numpy.
+torchlibrosa
+ftfy
+braceexpand
+webdataset
+wget
+progressbar
+h5py
+regex
+transformers
+soundfile
 librosa
 huggingface_hub
 requests
@@ -8,4 +20,5 @@ scipy
 scikit-learn
 matplotlib
 seaborn
+tqdm
 pytest
