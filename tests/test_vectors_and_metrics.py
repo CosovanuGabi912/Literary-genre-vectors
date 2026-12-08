@@ -71,3 +71,16 @@ def test_method_a():
     music = np.array([[0.1, 0.7], [0.85, 0.35]])
     scores = score_va(va, music)
     assert scores[0].argmax() == 0 and scores[1].argmax() == 1
+
+
+def test_arithmetic_moves_towards_direction():
+    from lgv.arithmetic import random_directions, shift_neighbors
+    E_text, genres, split, E_music, tags = synthetic()
+    d = genre_vectors(E_text, genres, split, GENRES)
+    Ec = E_music - E_music.mean(0)
+    push = d["gotic"] - d["aventura"]
+    neigh = shift_neighbors(Ec, push, alphas=[0, 2], k=10)
+    dark = np.array(["dark" in t for t in tags], dtype=float)
+    assert dark[neigh[2]].mean() > dark[neigh[0]].mean()  # mai multe melodii „dark” după împingere
+    R = random_directions(push, n=3)
+    assert np.allclose(np.linalg.norm(R, axis=1), np.linalg.norm(push))
