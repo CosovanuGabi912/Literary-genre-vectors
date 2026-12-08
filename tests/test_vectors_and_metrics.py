@@ -84,3 +84,26 @@ def test_arithmetic_moves_towards_direction():
     assert dark[neigh[2]].mean() > dark[neigh[0]].mean()  # mai multe melodii „dark” după împingere
     R = random_directions(push, n=3)
     assert np.allclose(np.linalg.norm(R, axis=1), np.linalg.norm(push))
+
+
+def test_check_title():
+    from lgv.books import check_title
+    assert check_title("Title: Around the World in Eighty Days\n", "Around the World in Eighty Days")[0]
+    assert check_title("Title: The prisoner of Zenda\n", "The Prisoner of Zenda")[0]
+    assert check_title("Title: Frankenstein; or, The modern Prometheus\n", "Frankenstein")[0]
+    assert not check_title("Title: Emma\n", "Dracula")[0]
+
+
+def test_text_long_averages_chunks():
+    from lgv.embeddings import ClapEncoder
+
+    class Fake(ClapEncoder):
+        def __init__(self):
+            pass
+
+        def text(self, texts, batch_size=64):
+            return normalize(np.array([[len(t.split()), 1.0] for t in texts]))
+
+    E = Fake().text_long(["a " * 110, "b " * 55], n_words=55)
+    assert E.shape == (2, 2)
+    assert np.allclose(E[0], normalize(np.array([[55.0, 1.0]]))[0])  # media a două bucăți identice

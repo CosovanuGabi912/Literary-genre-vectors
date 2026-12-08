@@ -47,6 +47,19 @@ class ClapEncoder:
             out.append(np.asarray(emb)[: len(batch)])
         return normalize(np.vstack(out))
 
+    def text_long(self, texts, n_words=55, batch_size=64):
+        """Vectorii pentru texte mai lungi decât limita modelului (77 de tokeni): fiecare text se
+        împarte în bucăți de n_words cuvinte, iar vectorul textului este media vectorilor bucăților."""
+        pieces, owner = [], []
+        for i, t in enumerate(texts):
+            words = t.split()
+            for j in range(0, max(len(words), 1), n_words):
+                pieces.append(" ".join(words[j:j + n_words]))
+                owner.append(i)
+        E = self.text(pieces, batch_size=batch_size)
+        owner = np.asarray(owner)
+        return normalize(np.vstack([E[owner == i].mean(0) for i in range(len(texts))]))
+
     def audio(self, paths, n_windows=3, batch_size=8):
         """Vectorii normalizați pentru o listă de fișiere audio. Din fiecare melodie se iau
         n_windows ferestre de 10 secunde (la 25%, 50%, 75% din durată), iar vectorii lor se mediază."""

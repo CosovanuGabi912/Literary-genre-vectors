@@ -45,8 +45,11 @@ def check_title(raw_text, expected_title):
     """Verifică dacă titlul din antetul Gutenberg conține titlul așteptat."""
     match = re.search(r"^Title:\s*(.+)$", raw_text, flags=re.MULTILINE)
     found = match.group(1).strip() if match else ""
-    key = expected_title.lower().replace("the ", "")[:12]
-    return key in found.lower(), found
+    def simplify(title):
+        title = title.lower().strip()
+        return title[4:] if title.startswith("the ") else title  # doar „The” de la început
+
+    return simplify(expected_title)[:12] in simplify(found), found
 
 
 def strip_gutenberg(raw_text):
@@ -75,9 +78,12 @@ def make_fragments(text, n_words=55, skip_fraction=0.02):
     return [" ".join(words[i:i + n_words]) for i in range(0, len(words) - n_words + 1, n_words)]
 
 
-def build_corpus(books=BOOKS, n_words=55, max_per_book=300, n_test_books=N_TEST_BOOKS, seed=0, verbose=True):
+def build_corpus(books=BOOKS, n_words=55, max_per_book=300, n_test_books=N_TEST_BOOKS, seed=0, verbose=True,
+                 chunks_per_fragment=1):
     """Descarcă toate cărțile și întoarce un tabel cu coloanele: gen, carte, split, text.
-    Împărțirea construcție/test se face pe cărți, nu pe fragmente."""
+    Împărțirea construcție/test se face pe cărți, nu pe fragmente.
+    Un fragment are n_words * chunks_per_fragment cuvinte (de exemplu 55 × 5 = 275); vectorul lui
+    se calculează ca media vectorilor bucăților de câte n_words cuvinte (vezi ClapEncoder.text_long)."""
     rng = random.Random(seed)
     rows = []
     for genre, items in books.items():
@@ -87,7 +93,7 @@ def build_corpus(books=BOOKS, n_words=55, max_per_book=300, n_test_books=N_TEST_
             ok, found = check_title(raw, title)
             if verbose:
                 print(f"[{'ok' if ok else 'VERIFICĂ'}] {book_id}: așteptat '{title}', găsit '{found}'")
-            fragments = make_fragments(strip_gutenberg(raw), n_words=n_words)
+            fragments = make_fragments(strip_gutenberg(raw), n_words=n_words * chunks_per_fragment)
             if len(fragments) > max_per_book:
                 fragments = rng.sample(fragments, max_per_book)
             split = "test" if book_id in test_ids else "constructie"
