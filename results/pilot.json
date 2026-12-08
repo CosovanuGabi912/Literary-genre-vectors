@@ -1,0 +1,15 @@
+{
+  "varianta_aleasa": "general",
+  "general": {
+    "valenta_rho": 0.5640637044345497,
+    "valenta_p": 3.398317940420747e-18,
+    "arousal_rho": 0.5398870181459255,
+    "arousal_p": 1.5871166155039625e-16
+  },
+  "muzica": {
+    "valenta_rho": 0.47310773893549424,
+    "valenta_p": 1.501565351147936e-12,
+    "arousal_rho": 0.28550058031070663,
+    "arousal_p": 4.169181044273072e-05
+  }
+}
