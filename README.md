@@ -32,7 +32,7 @@ python -m pytest -q tests
 
 | Date | Sursă | Folosire |
 | --- | --- | --- |
-| Cărți | [Project Gutenberg](https://www.gutenberg.org) (15 cărți, 3 genuri, autori diferiți) | vectorii de gen |
+| Cărți | [Project Gutenberg](https://www.gutenberg.org) (30 de cărți, 3 genuri × 10, autori diferiți; 8 de construcție + 2 de test pe gen) | vectorii de gen |
 | DEAM | [cvml.unige.ch/databases/DEAM](https://cvml.unige.ch/databases/DEAM/) (licență necomercială) | pilotul (valență și arousal date de oameni) |
 | MTG-Jamendo | [github.com/MTG/mtg-jamendo-dataset](https://github.com/MTG/mtg-jamendo-dataset), subsetul de stări/teme, 4 din cele 100 de arhive | vectorii de stare, E1, E3 |
 | NRC VAD (opțional) | [saifmohammad.com/WebPages/nrc-vad.html](https://saifmohammad.com/WebPages/nrc-vad.html) (uz necomercial) | metoda A |

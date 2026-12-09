@@ -5,28 +5,43 @@ import random
 import pandas as pd
 import requests
 
-# Cinci cărți pe gen, toate de autori diferiți. Ultimele două din fiecare gen sunt folosite la test.
+# Zece cărți pe gen, toate de autori diferiți. Ultimele două din fiecare gen sunt folosite la test (8+2, adică 80/20).
 BOOKS = {
     "gotic": [
         (345, "Dracula"),
         (84, "Frankenstein"),
         (696, "The Castle of Otranto"),
         (601, "The Monk"),
+        (3268, "The Mysteries of Udolpho"),
+        (174, "The Picture of Dorian Gray"),
+        (209, "The Turn of the Screw"),
+        (175, "The Phantom of the Opera"),
         (10007, "Carmilla"),
+        (5164, "The Beetle"),
     ],
     "aventura": [
         (120, "Treasure Island"),
         (103, "Around the World in Eighty Days"),
         (2166, "King Solomon's Mines"),
         (95, "The Prisoner of Zenda"),
+        (1257, "The Three Musketeers"),
+        (940, "The Last of the Mohicans"),
+        (78, "Tarzan of the Apes"),
+        (1965, "Captain Blood"),
         (139, "The Lost World"),
+        (558, "The Thirty-Nine Steps"),
     ],
     "romantic": [
         (1342, "Pride and Prejudice"),
         (4276, "North and South"),
         (2641, "A Room with a View"),
         (16389, "The Enchanted April"),
+        (1260, "Jane Eyre"),
+        (6053, "Evelina"),
+        (541, "The Age of Innocence"),
+        (157, "Daddy-Long-Legs"),
         (107, "Far from the Madding Crowd"),
+        (67979, "The Blue Castle"),
     ],
 }
 N_TEST_BOOKS = 2
