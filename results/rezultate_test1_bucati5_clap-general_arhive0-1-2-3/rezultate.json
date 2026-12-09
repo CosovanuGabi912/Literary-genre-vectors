@@ -1,0 +1,195 @@
+{
+  "coerenta_test": 0.5416036308623298,
+  "coerenta_carti": [
+    {
+      "carte": "The Lost World",
+      "gen real": "aventura",
+      "gen prezis": "aventura",
+      "profil gotic": -0.042,
+      "profil aventura": 0.313,
+      "profil romantic": -0.261
+    },
+    {
+      "carte": "Carmilla",
+      "gen real": "gotic",
+      "gen prezis": "gotic",
+      "profil gotic": 0.126,
+      "profil aventura": -0.174,
+      "profil romantic": 0.07
+    },
+    {
+      "carte": "Far from the Madding Crowd",
+      "gen real": "romantic",
+      "gen prezis": "aventura",
+      "profil gotic": -0.014,
+      "profil aventura": 0.022,
+      "profil romantic": -0.01
+    }
+  ],
+  "confuzie": {
+    "aventura": {
+      "aventura": 216,
+      "gotic": 18,
+      "romantic": 126
+    },
+    "gotic": {
+      "aventura": 31,
+      "gotic": 41,
+      "romantic": 73
+    },
+    "romantic": {
+      "aventura": 17,
+      "gotic": 38,
+      "romantic": 101
+    }
+  },
+  "pilot": {
+    "general": {
+      "valenta_rho": 0.5640637044345497,
+      "valenta_p": 3.398317940420747e-18,
+      "arousal_rho": 0.5398870181459255,
+      "arousal_p": 1.5871166155039625e-16
+    },
+    "muzica": {
+      "valenta_rho": 0.47310773893549424,
+      "valenta_p": 1.501565351147936e-12,
+      "arousal_rho": 0.28550058031070663,
+      "arousal_p": 4.169181044273072e-05
+    }
+  },
+  "varianta_clap": "general",
+  "setari": {
+    "n_test_books": 1,
+    "varianta_clap": "general",
+    "bucati_pe_fragment": 5,
+    "jamendo_parts": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "min_songs": 5,
+    "stari": [
+      "action",
+      "adventure",
+      "epic",
+      "dark",
+      "dramatic",
+      "love",
+      "romantic"
+    ]
+  },
+  "e1": {
+    "delta": 0.19208768609944868,
+    "p": 0.002997002997002997,
+    "delta_fara_ambigue": 0.23680308009881174,
+    "p_fara_ambigue": 0.000999000999000999,
+    "matrice": {
+      "action": {
+        "gotic": -0.11,
+        "aventura": 0.203,
+        "romantic": -0.109
+      },
+      "adventure": {
+        "gotic": 0.033,
+        "aventura": 0.059,
+        "romantic": -0.079
+      },
+      "epic": {
+        "gotic": 0.053,
+        "aventura": 0.172,
+        "romantic": -0.199
+      },
+      "dark": {
+        "gotic": 0.102,
+        "aventura": 0.075,
+        "romantic": -0.143
+      },
+      "dramatic": {
+        "gotic": 0.143,
+        "aventura": 0.054,
+        "romantic": -0.153
+      },
+      "love": {
+        "gotic": 0.06,
+        "aventura": -0.207,
+        "romantic": 0.149
+      },
+      "romantic": {
+        "gotic": 0.017,
+        "aventura": -0.122,
+        "romantic": 0.101
+      }
+    }
+  },
+  "e2": [
+    {
+      "alpha": 0.0,
+      "valenta (gotic-romantic)": 4.994,
+      "valenta (aleator)": 4.994,
+      "proportie dark (gotic-romantic)": 0.057,
+      "proportie dark (aleator)": 0.057
+    },
+    {
+      "alpha": 0.5,
+      "valenta (gotic-romantic)": 4.638,
+      "valenta (aleator)": 4.983,
+      "proportie dark (gotic-romantic)": 0.08,
+      "proportie dark (aleator)": 0.056
+    },
+    {
+      "alpha": 1.0,
+      "valenta (gotic-romantic)": 4.576,
+      "valenta (aleator)": 4.979,
+      "proportie dark (gotic-romantic)": 0.117,
+      "proportie dark (aleator)": 0.056
+    },
+    {
+      "alpha": 2.0,
+      "valenta (gotic-romantic)": 4.669,
+      "valenta (aleator)": 4.968,
+      "proportie dark (gotic-romantic)": 0.205,
+      "proportie dark (aleator)": 0.058
+    }
+  ],
+  "e3": [
+    {
+      "metoda": "B – vectori de gen",
+      "P@5": 0.134,
+      "MRR": 0.288,
+      "P@5 gotic": 0.076,
+      "P@5 aventura": 0.195,
+      "P@5 romantic": 0.099
+    },
+    {
+      "metoda": "D – CLAP direct",
+      "P@5": 0.044,
+      "MRR": 0.155,
+      "P@5 gotic": 0.043,
+      "P@5 aventura": 0.005,
+      "P@5 romantic": 0.079
+    },
+    {
+      "metoda": "D′ – CLAP direct, centrat",
+      "P@5": 0.11,
+      "MRR": 0.261,
+      "P@5 gotic": 0.07,
+      "P@5 aventura": 0.117,
+      "P@5 romantic": 0.116
+    },
+    {
+      "metoda": "aleator (așteptat)",
+      "P@5": 0.093,
+      "MRR": NaN,
+      "P@5 gotic": 0.076,
+      "P@5 aventura": 0.083,
+      "P@5 romantic": 0.108
+    }
+  ],
+  "numar": {
+    "fragmente": 3685,
+    "deam": 200,
+    "jamendo": 799,
+    "jamendo_ambigue": 12
+  }
+}
