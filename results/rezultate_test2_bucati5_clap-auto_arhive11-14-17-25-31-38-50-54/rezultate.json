@@ -1,0 +1,237 @@
+{
+  "coerenta_test": 0.558955223880597,
+  "coerenta_carti": [
+    {
+      "carte": "The Lost World",
+      "gen real": "aventura",
+      "gen prezis": "aventura",
+      "profil gotic": -0.157,
+      "profil aventura": 0.301,
+      "profil romantic": -0.244
+    },
+    {
+      "carte": "The Thirty-Nine Steps",
+      "gen real": "aventura",
+      "gen prezis": "aventura",
+      "profil gotic": -0.18,
+      "profil aventura": 0.257,
+      "profil romantic": -0.177
+    },
+    {
+      "carte": "Carmilla",
+      "gen real": "gotic",
+      "gen prezis": "gotic",
+      "profil gotic": 0.22,
+      "profil aventura": -0.225,
+      "profil romantic": 0.113
+    },
+    {
+      "carte": "The Beetle",
+      "gen real": "gotic",
+      "gen prezis": "gotic",
+      "profil gotic": 0.048,
+      "profil aventura": -0.036,
+      "profil romantic": 0.009
+    },
+    {
+      "carte": "Far from the Madding Crowd",
+      "gen real": "romantic",
+      "gen prezis": "romantic",
+      "profil gotic": -0.011,
+      "profil aventura": -0.002,
+      "profil romantic": 0.01
+    },
+    {
+      "carte": "The Blue Castle",
+      "gen real": "romantic",
+      "gen prezis": "romantic",
+      "profil gotic": -0.036,
+      "profil aventura": -0.172,
+      "profil romantic": 0.224
+    }
+  ],
+  "confuzie": {
+    "aventura": {
+      "aventura": 341,
+      "gotic": 113,
+      "romantic": 168
+    },
+    "gotic": {
+      "aventura": 27,
+      "gotic": 155,
+      "romantic": 116
+    },
+    "romantic": {
+      "aventura": 38,
+      "gotic": 129,
+      "romantic": 253
+    }
+  },
+  "pilot": {
+    "general": {
+      "valenta_rho": 0.5640637044345497,
+      "valenta_p": 3.398317940420747e-18,
+      "arousal_rho": 0.5398870181459255,
+      "arousal_p": 1.5871166155039625e-16
+    },
+    "muzica": {
+      "valenta_rho": 0.47310773893549424,
+      "valenta_p": 1.501565351147936e-12,
+      "arousal_rho": 0.28550058031070663,
+      "arousal_p": 4.169181044273072e-05
+    }
+  },
+  "varianta_clap": "general",
+  "setari": {
+    "n_test_books": 2,
+    "varianta_clap": "auto",
+    "bucati_pe_fragment": 5,
+    "jamendo_parts": [
+      11,
+      14,
+      17,
+      25,
+      31,
+      38,
+      50,
+      54
+    ],
+    "min_songs": 5,
+    "stari": [
+      "action",
+      "adventure",
+      "epic",
+      "dark",
+      "dramatic",
+      "horror",
+      "love",
+      "romantic"
+    ]
+  },
+  "e1": {
+    "delta": 0.19436015678088742,
+    "p": 0.005994005994005994,
+    "delta_fara_ambigue": 0.2084701487447092,
+    "p_fara_ambigue": 0.004995004995004995,
+    "matrice": {
+      "action": {
+        "gotic": -0.135,
+        "aventura": 0.26,
+        "romantic": -0.212
+      },
+      "adventure": {
+        "gotic": -0.132,
+        "aventura": 0.22,
+        "romantic": -0.167
+      },
+      "epic": {
+        "gotic": -0.019,
+        "aventura": 0.178,
+        "romantic": -0.194
+      },
+      "dark": {
+        "gotic": 0.04,
+        "aventura": 0.149,
+        "romantic": -0.201
+      },
+      "dramatic": {
+        "gotic": 0.021,
+        "aventura": 0.07,
+        "romantic": -0.096
+      },
+      "horror": {
+        "gotic": 0.116,
+        "aventura": 0.077,
+        "romantic": -0.168
+      },
+      "love": {
+        "gotic": -0.088,
+        "aventura": -0.046,
+        "romantic": 0.113
+      },
+      "romantic": {
+        "gotic": 0.23,
+        "aventura": -0.178,
+        "romantic": 0.052
+      }
+    }
+  },
+  "e2": [
+    {
+      "alpha": 0.0,
+      "valenta (gotic-romantic)": 4.994,
+      "valenta (aleator)": 4.994,
+      "proportie dark (gotic-romantic)": 0.064,
+      "proportie dark (aleator)": 0.064
+    },
+    {
+      "alpha": 0.5,
+      "valenta (gotic-romantic)": 4.635,
+      "valenta (aleator)": 4.984,
+      "proportie dark (gotic-romantic)": 0.102,
+      "proportie dark (aleator)": 0.068
+    },
+    {
+      "alpha": 1.0,
+      "valenta (gotic-romantic)": 4.472,
+      "valenta (aleator)": 4.979,
+      "proportie dark (gotic-romantic)": 0.193,
+      "proportie dark (aleator)": 0.07
+    },
+    {
+      "alpha": 2.0,
+      "valenta (gotic-romantic)": 4.368,
+      "valenta (aleator)": 4.97,
+      "proportie dark (gotic-romantic)": 0.382,
+      "proportie dark (aleator)": 0.075
+    }
+  ],
+  "e3": [
+    {
+      "metoda": "B – vectori de gen",
+      "P@5": 0.123,
+      "MRR": 0.275,
+      "P@5 gotic": 0.138,
+      "P@5 aventura": 0.183,
+      "P@5 romantic": 0.068
+    },
+    {
+      "metoda": "D – CLAP direct",
+      "P@5": 0.134,
+      "MRR": 0.219,
+      "P@5 gotic": 0.438,
+      "P@5 aventura": 0.014,
+      "P@5 romantic": 0.001
+    },
+    {
+      "metoda": "D′ – CLAP direct, centrat",
+      "P@5": 0.103,
+      "MRR": 0.239,
+      "P@5 gotic": 0.204,
+      "P@5 aventura": 0.051,
+      "P@5 romantic": 0.068
+    },
+    {
+      "metoda": "A – valență și arousal",
+      "P@5": 0.094,
+      "MRR": 0.216,
+      "P@5 gotic": 0.123,
+      "P@5 aventura": 0.097,
+      "P@5 romantic": 0.069
+    },
+    {
+      "metoda": "aleator (așteptat)",
+      "P@5": 0.089,
+      "MRR": NaN,
+      "P@5 gotic": 0.106,
+      "P@5 aventura": 0.088,
+      "P@5 romantic": 0.077
+    }
+  ],
+  "numar": {
+    "fragmente": 7610,
+    "deam": 200,
+    "jamendo": 1478,
+    "jamendo_ambigue": 29
+  }
+}

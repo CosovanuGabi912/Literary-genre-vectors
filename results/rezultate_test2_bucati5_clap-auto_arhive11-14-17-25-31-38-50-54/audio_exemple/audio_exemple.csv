@@ -1,0 +1,30 @@
+experiment,fisier,descriere
+pilot,pilot_vesela1.wav,Pilot – cea mai vesela după CLAP #1 · valența dată de oameni: 6.6
+pilot,pilot_vesela2.wav,Pilot – cea mai vesela după CLAP #2 · valența dată de oameni: 7.3
+pilot,pilot_trista1.wav,Pilot – cea mai trista după CLAP #1 · valența dată de oameni: 1.6
+pilot,pilot_trista2.wav,Pilot – cea mai trista după CLAP #2 · valența dată de oameni: 3.5
+e1,e1_gotic1.wav,E1 – a 1-a cea mai „gotic” melodie · etichete: ambiental · https://www.jamendo.com/track/184214
+e1,e1_gotic2.wav,E1 – a 2-a cea mai „gotic” melodie · etichete: emotional · https://www.jamendo.com/track/1166814
+e1,e1_aventura1.wav,"E1 – a 1-a cea mai „aventura” melodie · etichete: action, corporate, energetic, sport · https://www.jamendo.com/track/953631"
+e1,e1_aventura2.wav,E1 – a 2-a cea mai „aventura” melodie · etichete: advertising · https://www.jamendo.com/track/1098838
+e1,e1_romantic1.wav,E1 – a 1-a cea mai „romantic” melodie · etichete: melancholic · https://www.jamendo.com/track/231611
+e1,e1_romantic2.wav,"E1 – a 2-a cea mai „romantic” melodie · etichete: corporate, uplifting · https://www.jamendo.com/track/1271850"
+e2,e2_start1_alpha0.wav,"E2 – pornire 1, α = 0 · etichete: documentary, film, holiday · https://www.jamendo.com/track/1063331"
+e2,e2_start1_alpha0.5.wav,"E2 – pornire 1, α = 0.5 (gotic − romantic) · etichete: happy, uplifting · https://www.jamendo.com/track/1236854"
+e2,e2_start1_alpha1.wav,"E2 – pornire 1, α = 1 (gotic − romantic) · etichete: meditative · https://www.jamendo.com/track/556950"
+e2,e2_start1_alpha2.wav,"E2 – pornire 1, α = 2 (gotic − romantic) · etichete: meditative · https://www.jamendo.com/track/556950"
+e2,e2_start1_aleator.wav,"E2 – pornire 1, α = 2, direcție aleatoare · etichete: film · https://www.jamendo.com/track/1166925"
+e2,e2_start2_alpha0.wav,"E2 – pornire 2, α = 0 · etichete: adventure, children, sport · https://www.jamendo.com/track/1222031"
+e2,e2_start2_alpha0.5.wav,"E2 – pornire 2, α = 0.5 (gotic − romantic) · etichete: advertising, happy, positive, uplifting · https://www.jamendo.com/track/1066517"
+e2,e2_start2_alpha1.wav,"E2 – pornire 2, α = 1 (gotic − romantic) · etichete: meditative · https://www.jamendo.com/track/556950"
+e2,e2_start2_alpha2.wav,"E2 – pornire 2, α = 2 (gotic − romantic) · etichete: meditative · https://www.jamendo.com/track/556950"
+e2,e2_start2_aleator.wav,"E2 – pornire 2, α = 2, direcție aleatoare · etichete: christmas, happy · https://www.jamendo.com/track/1079150"
+e3,e3_gotic_B.wav,"E3 – gotic, metoda B – vectori de gen — · etichete: christmas, happy · https://www.jamendo.com/track/1391338"
+e3,e3_gotic_D_centrat.wav,"E3 – gotic, metoda D′ – CLAP direct, centrat — · etichete: cool · https://www.jamendo.com/track/313811"
+e3,e3_gotic_A.wav,"E3 – gotic, metoda A – valență și arousal — · etichete: melodic, relaxing · https://www.jamendo.com/track/134414"
+e3,e3_aventura_B.wav,"E3 – aventura, metoda B – vectori de gen ✅ · etichete: epic · https://www.jamendo.com/track/281017"
+e3,e3_aventura_D_centrat.wav,"E3 – aventura, metoda D′ – CLAP direct, centrat ✅ · etichete: action, adventure, dark · https://www.jamendo.com/track/1220950"
+e3,e3_aventura_A.wav,"E3 – aventura, metoda A – valență și arousal ✅ · etichete: adventure, sport · https://www.jamendo.com/track/1009350"
+e3,e3_romantic_B.wav,"E3 – romantic, metoda B – vectori de gen ✅ · etichete: dream, love, movie · https://www.jamendo.com/track/369917"
+e3,e3_romantic_D_centrat.wav,"E3 – romantic, metoda D′ – CLAP direct, centrat — · etichete: energetic, fun, happy, retro · https://www.jamendo.com/track/1164211"
+e3,e3_romantic_A.wav,"E3 – romantic, metoda A – valență și arousal — · etichete: happy · https://www.jamendo.com/track/1195914"

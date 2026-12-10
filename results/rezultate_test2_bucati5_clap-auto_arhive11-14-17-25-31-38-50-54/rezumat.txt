@@ -1,0 +1,65 @@
+=== REZUMAT test2_bucati5_clap-auto_arhive11-14-17-25-31-38-50-54 ===
+setari: test=2, clap=auto -> general, bucati=5, arhive=[11, 14, 17, 25, 31, 38, 50, 54], min_songs=5, numpy=2.4.6, gpu=True
+carti test: Carmilla, Far from the Madding Crowd, The Beetle, The Blue Castle, The Lost World, The Thirty-Nine Steps
+numar: fragmente=7610 (test=1340), deam=200, jamendo=1478, ambigue=29
+
+PILOT
+  general: rhoV=0.56 (p=3.4e-18), rhoA=0.54 (p=1.6e-16)
+  muzica: rhoV=0.47 (p=1.5e-12), rhoA=0.29 (p=4.2e-05)
+
+COERENTA test: 0.56 (sansa 0.33) | gotic 0.39, aventura 0.84, romantic 0.47
+confuzie:
+gen prezis  aventura  gotic  romantic
+gen real                             
+aventura         341     27        38
+gotic            113    155       129
+romantic         168    116       253
+pe carte:
+                     carte gen real gen prezis  profil gotic  profil aventura  profil romantic
+            The Lost World aventura   aventura        -0.157            0.301           -0.244
+     The Thirty-Nine Steps aventura   aventura        -0.180            0.257           -0.177
+                  Carmilla    gotic      gotic         0.220           -0.225            0.113
+                The Beetle    gotic      gotic         0.048           -0.036            0.009
+Far from the Madding Crowd romantic   romantic        -0.011           -0.002            0.010
+           The Blue Castle romantic   romantic        -0.036           -0.172            0.224
+
+E1: delta=0.194, p=0.006 | fara ambigue: delta=0.208, p=0.005
+melodii pe stare: {'action': 45, 'adventure': 47, 'epic': 73, 'dark': 109, 'dramatic': 45, 'horror': 15, 'love': 73, 'romantic': 49} | folosite: ['action', 'adventure', 'epic', 'dark', 'dramatic', 'horror', 'love', 'romantic']
+perechi etichete: {'action+adventure': 12, 'action+epic': 20, 'action+dark': 4, 'action+dramatic': 5, 'action+romantic': 2, 'adventure+epic': 5, 'adventure+dark': 2, 'adventure+dramatic': 1, 'adventure+romantic': 2, 'epic+dark': 5, 'epic+dramatic': 15, 'epic+romantic': 1, 'dark+dramatic': 7, 'dark+horror': 5, 'dark+love': 1, 'dark+romantic': 1, 'dramatic+horror': 1, 'dramatic+romantic': 6, 'love+romantic': 8}
+matrice C:
+          action  adventure   epic   dark  dramatic  horror   love  romantic
+gotic     -0.135     -0.132 -0.019  0.040     0.021   0.116 -0.088     0.230
+aventura   0.260      0.220  0.178  0.149     0.070   0.077 -0.046    -0.178
+romantic  -0.212     -0.167 -0.194 -0.201    -0.096  -0.168  0.113     0.052
+
+E2:
+ alpha  valenta (gotic-romantic)  valenta (aleator)  proportie dark (gotic-romantic)  proportie dark (aleator)
+   0.0                     4.994              4.994                            0.064                     0.064
+   0.5                     4.635              4.984                            0.102                     0.068
+   1.0                     4.472              4.979                            0.193                     0.070
+   2.0                     4.368              4.970                            0.382                     0.075
+
+METODA A: ridge r valenta=0.62, r arousal=0.71
+E3:
+                   metoda   P@5   MRR  P@5 gotic  P@5 aventura  P@5 romantic
+       B – vectori de gen 0.123 0.275      0.138         0.183         0.068
+          D – CLAP direct 0.134 0.219      0.438         0.014         0.001
+D′ – CLAP direct, centrat 0.103 0.239      0.204         0.051         0.068
+   A – valență și arousal 0.094 0.216      0.123         0.097         0.069
+       aleator (așteptat) 0.089   NaN      0.106         0.088         0.077
+E3 fara ambigue: B – vectori de gen: P@5=0.106, MRR=0.251; D – CLAP direct: P@5=0.134, MRR=0.218; D′ – CLAP direct, centrat: P@5=0.094, MRR=0.223; aleator (așteptat): P@5=0.078, MRR=nan
+
+EXEMPLE (B – vectori de gen):
+  Exemplu gotic | Carmilla | loc 1 | -- | christmas, happy | scor 1.0
+  Exemplu gotic | Carmilla | loc 2 | -- | melodic | scor 1.0
+  Exemplu gotic | Carmilla | loc 3 | -- | inspiring, meditative, relaxing | scor 1.0
+  Exemplu aventura | The Lost World | loc 1 | OK | epic | scor 1.0
+  Exemplu aventura | The Lost World | loc 2 | -- | energetic, fun, party | scor 1.0
+  Exemplu aventura | The Lost World | loc 3 | -- | love | scor 1.0
+  Exemplu romantic | The Blue Castle | loc 1 | OK | dream, love, movie | scor 1.0
+  Exemplu romantic | The Blue Castle | loc 2 | -- | inspiring | scor 1.0
+  Exemplu romantic | The Blue Castle | loc 3 | -- | happy, summer | scor 1.0
+  Cea mai bună potrivire dintre toate | The Thirty-Nine Steps | loc 1 | -- | love, melodic, romantic | scor 1.0
+
+AUDIO: 29 fragmente salvate in audio_exemple
+=== SFARSIT ===
